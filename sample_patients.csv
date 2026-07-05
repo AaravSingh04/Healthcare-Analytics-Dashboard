@@ -1,0 +1,16 @@
+PatientID,Age,Gender,Disease,BMI,BloodPressure
+1,25,Male,Diabetes,23.5,120
+2,40,Female,Hypertension,28.2,145
+3,31,Male,Asthma,24.1,118
+4,56,Female,Diabetes,31.2,152
+5,45,Male,Heart Disease,29.8,148
+6,37,Female,Asthma,22.7,116
+7,62,Male,Hypertension,30.5,160
+8,29,Female,Healthy,21.4,112
+9,51,Male,Diabetes,27.9,138
+10,34,Female,Healthy,23.0,115
+11,48,Male,Heart Disease,32.0,155
+12,27,Female,Asthma,20.8,110
+13,59,Male,Hypertension,29.1,150
+14,43,Female,Diabetes,26.7,135
+15,38,Male,Healthy,24.9,122
